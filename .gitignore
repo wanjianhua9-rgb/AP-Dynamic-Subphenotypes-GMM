@@ -1,0 +1,32 @@
+# Raw and derived clinical patient data (NEVER commit patient-level data or MIMIC-IV files)
+data/*.csv
+data/*.csv.gz
+data/*.xlsx
+data/*.xls
+data/*.parquet
+data/*.rds
+data/*.json
+data/raw/
+tables/
+figures/
+*.pdf
+*.png
+*.docx
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db
